@@ -5,8 +5,8 @@
 class MacLetterhead < Formula
   desc "Letterhead pdf as digital stationery: prints markdown without overprinting heade"
   homepage "https://github.com/easytocloud/Mac-letterhead"
-  url "https://github.com/easytocloud/Mac-letterhead/archive/refs/tags/v0.25.0.tar.gz"
-  sha256 "749e7962528100689efc325120383c36460a2b43e1bff6ca90447f84f7a4ba65"
+  url "https://github.com/easytocloud/Mac-letterhead/archive/refs/tags/v0.26.0.tar.gz"
+  sha256 "0fb0c756c2d24f81217bb73d29078b1bdeb4ebc00c0724e436bc98c14ad27b3b"
   license "MIT"
 
   depends_on "uv"
